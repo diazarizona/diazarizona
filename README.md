@@ -1,7 +1,7 @@
 # Halo, saya Nanda 👋
 
 **Nanda Diaz Arizona**
-Praktisi digital forensik dan dosen Teknik Informatika di Universitas Bina Sarana Informatika (UBSI) Kampus Pontianak. Saya juga bekerja sebagai IT Manager dan mengelola jaringan ISP berbasis MikroTik.
+Praktisi digital forensik dan dosen Teknik Informatika di Universitas Bina Sarana Informatika (UBSI) Kampus Pontianak.
 
 ## 🔍 Fokus
 
