@@ -26,3 +26,4 @@ Praktisi digital forensik dan dosen Teknik Informatika di Universitas Bina Saran
 
 - Website: [arizona.my.id](https://arizona.my.id)
 - Instagram: [@nanda_diaz_arizona](https://instagram.com/nanda_diaz_arizona)
+- SINTA: [Profil SINTA](https://sinta.kemdiktisaintek.go.id/authors/profile/6077357)
