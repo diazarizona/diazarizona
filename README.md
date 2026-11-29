@@ -1,29 +1,29 @@
-# Halo, saya Nanda 👋
+# Hi, I'm Nanda 👋
 
 **Nanda Diaz Arizona**
-Praktisi digital forensik dan dosen Teknik Informatika di Universitas Bina Sarana Informatika (UBSI) Kampus Pontianak.
+Digital forensics practitioner and lecturer in Informatics Engineering at Universitas Bina Sarana Informatika (UBSI), Pontianak Campus.
 
-## 🔍 Fokus
+## 🔍 Focus
 
-- Digital forensik dan analisis perangkat
-- Jaringan dan MikroTik (PPPoE, hotspot)
-- Keamanan siber dan edukasi
-- PowerShell dan alat bantu buatan sendiri
+- Digital forensics and device analysis
+- Networking and MikroTik (PPPoE, hotspot)
+- Cybersecurity and education
+- PowerShell and self-built tools
 
-## 🧰 Teknologi
+## 🧰 Technologies
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
 ![MikroTik](https://img.shields.io/badge/MikroTik-293239?logo=mikrotik&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-## 📌 Proyek
+## 📌 Projects
 
-- **[Borneo Monitor Proses](https://github.com/diazarizona/Monitor)**: monitor proses, koneksi, dan bandwidth untuk Windows dengan PowerShell.
-- **[MalScan v1.0](https://github.com/diazarizona/MalScan-v1.0)**: pemeriksa keamanan PC Windows dan HP Android berbasis PowerShell, tanpa instalasi.
+- **[Borneo Monitor Proses](https://github.com/diazarizona/Monitor)**: process, connection, and bandwidth monitor for Windows, built with PowerShell.
+- **[MalScan v1.0](https://github.com/diazarizona/MalScan-v1.0)**: a security checker for Windows PCs and Android phones, built with PowerShell, no installation required.
 
-## 🔗 Hubungi saya
+## 🔗 Contact me
 
 - Website: [arizona.my.id](https://arizona.my.id)
 - Instagram: [@nanda_diaz_arizona](https://instagram.com/nanda_diaz_arizona)
-- SINTA: [Profil SINTA](https://sinta.kemdiktisaintek.go.id/authors/profile/6077357)
+- SINTA: [SINTA Profile](https://sinta.kemdiktisaintek.go.id/authors/profile/6077357)
