@@ -20,6 +20,7 @@ Praktisi digital forensik dan dosen Teknik Informatika di Universitas Bina Saran
 ## 📌 Proyek
 
 - **[Borneo Monitor Proses](https://github.com/diazarizona/Monitor)**: monitor proses, koneksi, dan bandwidth untuk Windows dengan PowerShell.
+- **[MalScan v1.0](https://github.com/diazarizona/MalScan-v1.0)**: pemeriksa keamanan PC Windows dan HP Android berbasis PowerShell, tanpa instalasi.
 
 ## 🔗 Hubungi saya
 
